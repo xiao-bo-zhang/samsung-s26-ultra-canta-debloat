@@ -1,6 +1,6 @@
 # Samsung Galaxy S26 Ultra Canta 激进精简预设
 
-一份配合 [Canta](https://github.com/samolego/Canta) + [Shizuku](https://shizuku.rikka.app/) 使用的三星系统精简预设，共精简系统自带的 **203 个包**，预设名 `261212`（description: `safe`）。
+一份配合 [Canta](https://github.com/samolego/Canta) + [Shizuku](https://shizuku.rikka.app/) 使用的三星系统精简预设，共精简系统自带的 **203 个包**，预设名 `261212`（description: `safe`）。**本预设只在三星 Galaxy S26 Ultra（SM-S948B）上实测；其它机型未知、未经测试，不要直接套用。**
 
 **精简总览：** 系统自带的 203 个包主要精简掉以下功能：Bixby 与语音助手（含 Google 热词唤醒）；三星离线翻译语言包与口译（连带 S Pen 悬停翻译）；三星冗余服务与推广（如个性化推荐、主题商店、Galaxy Store）；三星自带应用（如三星键盘、「我的文件」、三星视频等，默认用第三方替代）；跨设备 / 互联服务；AI 相关组件；Google 冗余组件；Facebook 等预装；打印与梦想屏保；紧急警报等。也就是说，应用本预设后上述功能将不可用——若你依赖其中任何一项，请先从预设中剔除对应包，或事后在 Canta 里单独恢复（分类明细与代价见下文）。
 
@@ -14,7 +14,7 @@
 | 系统 | One UI 9.0 / Android 17 |
 | 预设文件 | [`canta-preset-261212.json`](canta-preset-261212.json)，精简系统自带 203 个包 |
 
-其他三星机型 / One UI 版本**未经实测**。包名对不上的包 Canta 会自动跳过，但同名包在别的机型上可能承担不同功能，请逐项核对，不要整表照搬。
+**本预设只在三星 Galaxy S26 Ultra（SM-S948B，One UI 9.0 / Android 17）上实测。其它机型（包括其它三星机型、其它型号版本及 One UI 版本）在本预设下的表现未知、未经测试，不要直接套用、不要整表照搬。** 包名对不上的包 Canta 虽会自动跳过，但同名包在别的机型上可能承担不同功能；如要在其它机型上参考，务必逐项核对每个包的作用与代价，后果自担。
 
 ## 需要什么
 
