@@ -1,3 +1,5 @@
+> **定版更新（2026-12-29）：** Canta 预设定版已更新为 **232 版**，文件 `canta-preset-20261229.json`（预设名 `s26-ultra-261229-232`，232 个包）。此前 202 版（`canta-preset-20261227.json`）作废，不再作为定版/恢复预设；旧文件保留仅供对照。232 版相对 202 版新增 31 个包、移除 1 个（`com.google.android.apps.bard`），无 Knox 相关包。以下历史说明如与本条冲突，以本条为准。
+
 # Samsung Galaxy S26 Ultra Canta 激进精简预设
 
 一份配合 [Canta](https://github.com/samolego/Canta) + [Shizuku](https://shizuku.rikka.app/) 使用的三星系统精简预设，共精简系统自带的 **207 个包**，预设名 `207 deleted`（description: `20261214`，2026-12-14 更新）。旧预设 `261212`（203 包，description: `safe`）仍保留在仓库中。**本预设只在三星 Galaxy S26 Ultra（SM-S948B）上实测；其它机型未知、未经测试，不要直接套用。**
